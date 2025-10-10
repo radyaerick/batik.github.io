@@ -232,10 +232,7 @@
                     <div class="p-6">
                         <h3 class="font-serif text-xl font-bold text-amber-900 mb-2">Batik Parang</h3>
                         <p class="text-gray-600 mb-4">Motif lereng yang melambangkan kesinambungan dan tidak pernah putus...</p>
-                        <button onclick="openProductModal('Batik Parang')" 
-                                class="w-full bg-amber-100 text-amber-800 py-2 rounded-lg font-semibold hover:bg-amber-200 transition duration-300">
-                            Lihat Detail
-                        </button>
+                        
                     </div>
                 </div>
 
@@ -251,10 +248,7 @@
                     <div class="p-6">
                         <h3 class="font-serif text-xl font-bold text-amber-900 mb-2">Batik Mega Mendung</h3>
                         <p class="text-gray-600 mb-4">Motif awan yang melambangkan kesabaran dan tidak mudah marah...</p>
-                        <button onclick="openProductModal('Batik Mega Mendung')" 
-                                class="w-full bg-amber-100 text-amber-800 py-2 rounded-lg font-semibold hover:bg-amber-200 transition duration-300">
-                            Lihat Detail
-                        </button>
+                        
                     </div>
                 </div>
 
@@ -270,10 +264,7 @@
                     <div class="p-6">
                         <h3 class="font-serif text-xl font-bold text-amber-900 mb-2">Batik Kawung</h3>
                         <p class="text-gray-600 mb-4">Motif geometris bulatan seperti buah kawung (sejenis kelapa)...</p>
-                        <button onclick="openProductModal('Batik Kawung')" 
-                                class="w-full bg-amber-100 text-amber-800 py-2 rounded-lg font-semibold hover:bg-amber-200 transition duration-300">
-                            Lihat Detail
-                        </button>
+                       
                     </div>
                 </div>
 
@@ -338,61 +329,7 @@
         </div>
     </footer>
 
-    <!-- Product Modal -->
-    <div id="productModal" class="fixed inset-0 bg-black bg-opacity-50 hidden items-center justify-center z-50 p-4">
-        <div class="bg-white rounded-2xl max-w-4xl w-full max-h-[90vh] overflow-y-auto">
-            <div class="p-6">
-                <div class="flex justify-between items-center mb-6">
-                    <h3 class="font-serif text-2xl font-bold text-amber-900" id="modalTitle">Batik Parang</h3>
-                    <button onclick="closeProductModal()" class="text-gray-500 hover:text-gray-700">
-                        <i class="fas fa-times text-xl"></i>
-                    </button>
-                </div>
-                
-                <div class="grid md:grid-cols-2 gap-8">
-                    <div>
-                        <img id="modalImage" src="https://images.unsplash.com/photo-1583778176476-4a8b4757877f?w=500&h=500&fit=crop" 
-                             alt="Batik Detail" class="w-full rounded-lg shadow-lg">
-                    </div>
-                    
-                    <div>
-                        <div class="mb-6">
-                            <h4 class="font-bold text-gray-800 mb-2">Deskripsi Motif</h4>
-                            <p id="modalDescription" class="text-gray-600">
-                                Motif Parang merupakan salah satu motif batik tertua di Indonesia. 
-                                Bentuknya yang menyerupai huruf "S" yang saling berkaitan melambangkan 
-                                kesinambungan hidup dan tidak pernah putus. Motif ini awalnya hanya 
-                                boleh digunakan oleh kalangan keraton.
-                            </p>
-                        </div>
-                        
-                        <div class="mb-6">
-                            <h4 class="font-bold text-gray-800 mb-2">Makna Filosofis</h4>
-                            <p id="modalPhilosophy" class="text-gray-600">
-                                Melambangkan petunjuk jalan menuju kebenaran dan kesempurnaan. 
-                                Juga menggambarkan hubungan yang harmonis antara manusia dengan 
-                                Tuhan, manusia dengan manusia, dan manusia dengan alam.
-                            </p>
-                        </div>
-                        
-                        <div class="mb-6">
-                            <h4 class="font-bold text-gray-800 mb-2">Daerah Asal</h4>
-                            <p id="modalOrigin" class="text-gray-600">Jawa Tengah, khususnya Solo dan Yogyakarta</p>
-                        </div>
-                        
-                        <div>
-                            <h4 class="font-bold text-gray-800 mb-2">Warna Dominan</h4>
-                            <div class="flex space-x-2">
-                                <div class="w-8 h-8 bg-amber-600 rounded-full border"></div>
-                                <div class="w-8 h-8 bg-brown-800 rounded-full border"></div>
-                                <div class="w-8 h-8 bg-white rounded-full border"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
+   
 
     <script>
         // Mobile Menu Toggle
